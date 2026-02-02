@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bf4d36236a87deb4585a547a0655910e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - BuffEffect: {fileID: 5060215583579577212, guid: 3e84de9a51311de4bbf7b5dd55100e4b, type: 3}
+  - HealingEffect: {fileID: 1389947044595643305, guid: 5b0d5793434b3b04a91449223de4bce7, type: 3}
+  - FireBoomEffect: {fileID: 1372342319225768779, guid: 58bfd4e6e08a9f74e921e855153deac1, type: 3}
+  - RockBoomEffect: {fileID: 2054953903393426400, guid: 7e8c8b7877e48ed4dae9caf2f3eb7de4, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
